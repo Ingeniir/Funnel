@@ -1,7 +1,7 @@
 # Funnel
 
-MCP développer en Rust permettant à une ia en ligne utilisant un mcp de lire les fichiers dans un dossier $Home/Programming/projects
+Funnel est un serveur MCP écrit en Rust qui permettra à une IA en ligne de retrouver un projet par son nom et d’en lire les fichiers.
 
 ## Limites
 
-La première limite du projet c'est qu'il ne pourra pas lire autre fichiers que ce dans le dossier $Home/Programming/projects
+Dans sa première version, Funnel fonctionnera en lecture seule et refusera de lire tout fichier situé en dehors de `$HOME/Programming/projects`, même si un lien symbolique y mène.
